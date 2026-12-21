@@ -15,7 +15,6 @@
 - 🎓 **BCA Student** at N.C. Autonomous College, Jajpur  
 - ♦️ **MAJOR IN AI** certified at IIT ROPAR  
 - 📚 Preparing for **NIMCET 2027**  
-- ⚡ Fun Fact: Playing cricket 🏏, photography 📸
 - My Insta profile:https://wwww.instagram.com/asr.arvh
 
 ---
