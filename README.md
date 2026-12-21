@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+Scuebaduuuu;AI+%26+ML+Enthusiast;BCA+Student;Certified+at+IIT+Ropar" alt="Typing Animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=F75C7E&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B%2C+nikki;AI+%26+ML+Enthusiast;BCA+Student;Certified+at+IIT+Ropar" alt="Typing Animation" />
 </h1>
 
 ---
@@ -95,5 +95,5 @@
 
 ---
 
-⭐️ From [scuebaduuuu2425](https://github.com/scuebaduuuu2425)
+⭐️ From [n1kkia0](https://github.com/n1kkia0)
 
