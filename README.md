@@ -16,7 +16,7 @@
 - ♦️ **MAJOR IN AI** certified at IIT ROPAR  
 - 📚 Preparing for **NIMCET 2027**  
 - ⚡ Fun Fact: Playing cricket 🏏, photography 📸
-- My Instagram Profile:https://wwww.instagram.com/asr.arvh
+- My Insta profile:https://wwww.instagram.com/asr.arvh
 
 ---
 
